@@ -101,19 +101,19 @@ class PecasPanel extends JPanel {
             g2.setFont(new Font("Arial", Font.BOLD, 16));
 
             FontMetrics fm = g2.getFontMetrics();
-            int fWidth = fm.stringWidth("F");
+            int fWidth = fm.stringWidth("FS");
             int fHeight = fm.getAscent();
 
             if ("Comprimento".equals(finishSide) || "Ambos".equals(finishSide)) {
                 int x = offsetX + (length - fWidth) / 2;
                 int y = offsetY - 10;
-                g2.drawString("F", x, y);
+                g2.drawString("FS", x, y);
             }
 
             if ("Largura".equals(finishSide) || "Ambos".equals(finishSide)) {
                 int x = offsetX - fWidth - 10;
                 int y = offsetY + (width + fHeight) / 2 - 5;
-                g2.drawString("F", x, y);
+                g2.drawString("FS", x, y);
             }
         }
     }
